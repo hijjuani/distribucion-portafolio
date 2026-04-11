@@ -1,5 +1,6 @@
 # 📐 Optimizador de Portafolio – Método Simplex
 
+Problema: asignar el porcentaje óptimo de cada activo en un portafolio.
 Distribuye un presupuesto de inversión entre un conjunto de activos financieros aplicando **Programación Lineal (Método Simplex)**, respetando porcentajes mínimos y máximos definidos por el usuario. Los precios se obtienen en tiempo real desde Yahoo Finance.
 
 ---
